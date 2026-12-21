@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servicios | MARK Soluciones Integrales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Fondo global con latido detras de toda la pagina -->
+  <div class="global-pulse-bg" aria-hidden="true">
+    <img src="img/house-modern.jpg" alt="" class="global-pulse-bg__img" />
+    <div class="global-pulse-bg__overlay"></div>
+  </div>
+
+  <!-- Cabecera del sitio -->
+  <header class="site-header">
+    <a href="./index.html" class="brand-link">
+      <img
+        src="img/logo-mark.jpg"
+        alt="Logo MARK Soluciones Integrales"
+        class="header-logo"
+        data-fallback-index="0"
+        onerror="
+          const fb = ['img/logo.png', 'img/logo.jpg', 'img/logo.jpeg', 'img/logo.webp'];
+          const k = Number(this.dataset.fallbackIndex || 0);
+          if (k < fb.length) { this.dataset.fallbackIndex = k + 1; this.src = fb[k]; }
+          else { this.style.display = 'none'; }
+        "
+      />
+      <span class="brand-name">MARK Soluciones Integrales</span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <ul class="menu">
+        <li><a href="./index.html">Inicio</a></li>
+        <li><a href="./services.html" aria-current="page">Servicios</a></li>
+        <li><a href="./projects.html">Proyectos</a></li>
+        <li><a href="./about.html">Nosotros</a></li>
+        <li><a href="./contact.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <button
+      type="button"
+      class="button"
+      data-open-semimodal="true"
+      data-semimodal-trigger="true"
+      data-service="Remodelacion General"
+    >
+      Cotización rápida
+    </button>
+  </header>
+
+  <main class="container">
+    <section class="section-block">
+      <p class="hero-kicker">Especialidades de construcción y remodelación</p>
+      <h1 class="ref-display-title">Nuestros Servicios</h1>
+      <p class="page-intro">
+        Conozca cada servicio con fotografías reales de nuestro trabajo. Pase el cursor o toque
+        una tarjeta para ver el barrido de revelado y haga clic para cotizar.
+      </p>
+
+      <div class="feature-list">
+        <article
+          class="card"
+          role="button"
+          tabindex="0"
+          data-open-semimodal="true"
+          data-semimodal-trigger="true"
+          data-service="Banos y Azulejos"
+        >
+          <div class="blueprint-frame">
+            <img src="img/primary-bath-900.avif" alt="Remodelación de ducha con azulejo tipo mármol y vidrio" onerror="this.src='img/shower-bench-900.avif';" />
+            <span class="blueprint-badge">Baños</span>
+          </div>
+          <div class="card-content">
+            <h2>Baños y Azulejos</h2>
+            <p>Duchas, bancas, recubrimientos cerámicos o tipo mármol, tocadores y acabados de baño.</p>
+          </div>
+        </article>
+
+        <article
+          class="card"
+          role="button"
+          tabindex="0"
+          data-open-semimodal="true"
+          data-semimodal-trigger="true"
+          data-service="Concreto y Patios"
+        >
+          <div class="blueprint-frame">
+            <img src="img/concrete-walk-900.avif" alt="Trabajo de concreto y caminamientos exteriores" onerror="this.src='img/sideyard-pour-900.avif';" />
+            <span class="blueprint-badge">Concreto</span>
+          </div>
+          <div class="card-content">
+            <h2>Concreto y Patios</h2>
+            <p>Caminamientos, entradas, cimbra, colados, patios laterales y áreas techadas.</p>
+          </div>
+        </article>
+
+        <article
+          class="card"
+          role="button"
+          tabindex="0"
+          data-open-semimodal="true"
+          data-semimodal-trigger="true"
+          data-service="Plomeria y Electricidad"
+        >
+          <div class="blueprint-frame">
+            <img src="img/side-forms-900.avif" alt="Instalación de tubería y trabajos de plomería y electricidad" onerror="this.src='img/sideyard-forms-900.avif';" />
+            <span class="blueprint-badge">Instalaciones</span>
+          </div>
+          <div class="card-content">
+            <h2>Plomería y Electricidad</h2>
+            <p>Tendido de tuberías, drenajes, conexiones, instalaciones eléctricas y reparaciones.</p>
+          </div>
+        </article>
+
+        <article
+          class="card"
+          role="button"
+          tabindex="0"
+          data-open-semimodal="true"
+          data-semimodal-trigger="true"
+          data-service="Pintura, Drywall y Madera"
+        >
+          <div class="blueprint-frame">
+            <img src="img/house-after.jpg" alt="Fachada renovada, pintura exterior, drywall y carpintería" onerror="this.src='img/patio-cover-900.avif';" />
+            <span class="blueprint-badge">Fachadas y Drywall</span>
+          </div>
+          <div class="card-content">
+            <h2>Fachadas, Pintura, Drywall y Madera</h2>
+            <p>Reparación de inmuebles, pintura de fachadas e interiores, tablaroca/drywall y madera.</p>
+          </div>
+        </article>
+
+        <article
+          class="card"
+          role="button"
+          tabindex="0"
+          data-open-semimodal="true"
+          data-semimodal-trigger="true"
+          data-service="Banos y Azulejos"
+        >
+          <div class="blueprint-frame">
+            <img
+              src="img/bath-vanity-900_2.avif"
+              alt="Tocador de baño y detalles de acabado"
+              data-fallback-index="0"
+              onerror="
+                const fb = ['img/vanity-tile-900.avif', 'img/primary-bath-900.avif', 'img/shower-bench-900.avif'];
+                const k = Number(this.dataset.fallbackIndex || 0);
+                if (k < fb.length) { this.dataset.fallbackIndex = k + 1; this.src = fb[k]; }
+              "
+            />
+            <span class="blueprint-badge">Acabados</span>
+          </div>
+          <div class="card-content">
+            <h2>Tocadores y Acabados de Baño</h2>
+            <p>Instalación de muebles de baño, cubiertas, grifería y sellado resistente a la humedad.</p>
+          </div>
+        </article>
+
+        <article
+          class="card"
+          role="button"
+          tabindex="0"
+          data-open-semimodal="true"
+          data-semimodal-trigger="true"
+          data-service="Concreto y Patios"
+        >
+          <div class="blueprint-frame">
+            <img src="img/patio-cover-900.avif" alt="Techo de patio y estructuras exteriores" onerror="this.src='img/shower-bench-900.avif';" />
+            <span class="blueprint-badge">Exteriores</span>
+          </div>
+          <div class="card-content">
+            <h2>Patios Techados y Exteriores</h2>
+            <p>Estructuras de sombra, patios y mejoras exteriores listas para disfrutar.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>MARK Soluciones Integrales — Remodelación y Construcción</p>
+  </footer>
+
+  <!-- Semimodal lateral de cotizacion -->
+  <div class="semimodal-backdrop" id="semimodalBackdrop" aria-hidden="true"></div>
+  <aside class="semimodal-panel" id="semimodalDrawer" role="dialog" aria-modal="true" aria-labelledby="semimodalTitle" aria-hidden="true">
+    <div class="semimodal-header">
+      <div>
+        <span class="hero-kicker">Cotizacion rapida</span>
+        <h2 id="semimodalTitle">Solicitar cotizacion</h2>
+      </div>
+      <button type="button" class="semimodal-close" id="semimodalClose" aria-label="Cerrar">&times;</button>
+    </div>
+    <form id="semimodalForm" class="semimodal-form">
+      <div class="field">
+        <label for="semimodalService">Servicio</label>
+        <select id="semimodalService" name="service">
+          <option value="Remodelacion General">Remodelacion General</option>
+          <option value="Banos y Azulejos">Banos y Azulejos</option>
+          <option value="Concreto y Patios">Concreto y Patios</option>
+          <option value="Plomeria y Electricidad">Plomeria y Electricidad</option>
+          <option value="Pintura, Drywall y Madera">Pintura, Drywall y Madera</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="semimodalName">Nombre</label>
+        <input id="semimodalName" name="name" type="text" required placeholder="Su nombre" />
+      </div>
+      <div class="field">
+        <label for="semimodalPhone">Telefono</label>
+        <input id="semimodalPhone" name="phone" type="tel" required placeholder="(818) 555-0100" />
+      </div>
+      <div class="field">
+        <label for="semimodalNotes">Detalles del proyecto</label>
+        <textarea id="semimodalNotes" name="notes" rows="3" placeholder="Describa brevemente el trabajo..."></textarea>
+      </div>
+      <button type="submit" class="button">Enviar cotizacion</button>
+      <div id="semimodalStatus" class="semimodal-status" role="status"></div>
+    </form>
+  </aside>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

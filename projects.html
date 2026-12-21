@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | MARK Soluciones Integrales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Global pulsing background behind the entire page -->
+  <div class="global-pulse-bg" aria-hidden="true">
+    <img src="img/house-modern.jpg" alt="" class="global-pulse-bg__img" />
+    <div class="global-pulse-bg__overlay"></div>
+  </div>
+
+  <!-- Site header -->
+  <header class="site-header">
+    <a href="./index.html" class="brand-link">
+      <img
+        src="img/logo-mark.png"
+        alt="MARK Soluciones Integrales Logo"
+        class="header-logo"
+        data-fallback-index="0"
+        onerror="
+          const fallbacks = ['img/logo-mark.jpg', 'img/logo.png', 'img/logo.jpg', 'img/logo.jpeg', 'img/logo.webp'];
+          const i = Number(this.dataset.fallbackIndex || 0);
+          if (i < fallbacks.length) {
+            this.dataset.fallbackIndex = i + 1;
+            this.src = fallbacks[i];
+          } else {
+            this.style.display = 'none';
+          }
+        "
+      />
+      <span class="brand-name">MARK Soluciones Integrales</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <ul class="menu">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./services.html">Services</a></li>
+        <li><a href="./projects.html" aria-current="page">Projects</a></li>
+        <li><a href="./about.html">About Us</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button
+      type="button"
+      class="button"
+      data-open-semimodal="true"
+      data-semimodal-trigger="true"
+      data-service="General Remodeling"
+    >
+      Quick Quote
+    </button>
+  </header>
+
+  <main class="container">
+    <section class="section-block">
+      <p class="hero-kicker">Completed Projects Portfolio</p>
+      <h1 class="ref-display-title">Completed Projects</h1>
+      <p class="page-intro">
+        Finished work in bathrooms, concrete, facades, and utilities. Click any project
+        to request a similar quote.
+      </p>
+    </section>
+
+    <!-- Continuous marquee -->
+    <section class="section-block">
+      <h2 class="section-title">Continuous Project Showcase</h2>
+      <div class="marquee-band" aria-label="Continuous project gallery">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <div class="marquee-item">
+              <img
+                src="img/bath-vanity-900_2.avif"
+                alt="Bathroom vanity with marble countertop"
+                data-fallback-index="0"
+                onerror="
+                  const fb = ['img/vanity-tile-900.avif', 'img/primary-bath-900.avif', 'img/shower-bench-900.avif'];
+                  const k = Number(this.dataset.fallbackIndex || 0);
+                  if (k < fb.length) { this.dataset.fallbackIndex = k + 1; this.src = fb[k]; }
+                  else { this.closest('.marquee-item').style.display = 'none'; }
+                "
+              />
+            </div>
+            <div class="marquee-item"><img src="img/primary-bath-900.avif" alt="Tempered glass shower enclosure and marble-look walls" onerror="this.closest('.marquee-item').style.display='none'" /></div>
+            <div class="marquee-item"><img src="img/shower-bench-900.avif" alt="Built-in shower bench and mosaic tile floor" onerror="this.closest('.marquee-item').style.display='none'" /></div>
+            <div class="marquee-item"><img src="img/concrete-walk-900.avif" alt="Front concrete walkway with diamond control joints" onerror="this.closest('.marquee-item').style.display='none'" /></div>
+            <div class="marquee-item"><img src="img/tub-shower-900.avif" alt="Bathtub with ceramic wall tile" onerror="this.closest('.marquee-item').style.display='none'" /></div>
+            <div class="marquee-item"><img src="img/patio-cover-900.avif" alt="Covered outdoor patio" onerror="this.closest('.marquee-item').style.display='none'" /></div>
+            <div class="marquee-item"><img src="img/side-forms-900.avif" alt="Trench pipe installation" onerror="this.closest('.marquee-item').style.display='none'" /></div>
+            <div class="marquee-item"><img src="img/sideyard-pour-900.avif" alt="Side-yard concrete pour" onerror="this.closest('.marquee-item').style.display='none'" /></div>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <div class="marquee-item">
+              <img
+                src="img/bath-vanity-900_2.avif"
+                alt=""
+                data-fallback-index="0"
+                onerror="
+                  const fb = ['img/vanity-tile-900.avif', 'img/primary-bath-900.avif', 'img/shower-bench-900.avif'];
+                  const k = Number(this.dataset.fallbackIndex || 0);
+                  if (k < fb.length) { this.dataset.fallbackIndex = k + 1; this.src = fb[k]; }
+                  else { this.closest('.marquee-item').style.display = 'none'; }
+                "
+              />
+            </div>
+            <div class="marquee-item"><img src="img/primary-bath-900.avif" alt="" onerror="this.closest('.marquee-item').style.display='none'" /></div>
+            <div class="marquee-item"><img src="img/shower-bench-900.avif" alt="" onerror="this.closest('.marquee-item').style.display='none'" /></div>
+            <div class="marquee-item"><img src="img/concrete-walk-900.avif" alt="" onerror="this.closest('.marquee-item').style.display='none'" /></div>
+            <div class="marquee-item"><img src="img/tub-shower-900.avif" alt="" onerror="this.closest('.marquee-item').style.display='none'" /></div>
+            <div class="marquee-item"><img src="img/patio-cover-900.avif" alt="" onerror="this.closest('.marquee-item').style.display='none'" /></div>
+            <div class="marquee-item"><img src="img/side-forms-900.avif" alt="" onerror="this.closest('.marquee-item').style.display='none'" /></div>
+            <div class="marquee-item"><img src="img/sideyard-pour-900.avif" alt="" onerror="this.closest('.marquee-item').style.display='none'" /></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project breakdown -->
+    <section class="section-block">
+      <h2 class="section-title">Project Details (Click to Quote Similar Work)</h2>
+      <div class="feature-list">
+        <article
+          class="card"
+          role="button"
+          tabindex="0"
+          data-open-semimodal="true"
+          data-semimodal-trigger="true"
+          data-service="Bathrooms and Tile"
+        >
+          <div class="blueprint-frame">
+            <img
+              src="img/bath-vanity-900_2.avif"
+              alt="Bathroom vanity with marble countertop and fixtures"
+              data-fallback-index="0"
+              onerror="
+                const fb = ['img/vanity-tile-900.avif', 'img/primary-bath-900.avif', 'img/shower-bench-900.avif'];
+                const k = Number(this.dataset.fallbackIndex || 0);
+                if (k < fb.length) { this.dataset.fallbackIndex = k + 1; this.src = fb[k]; }
+              "
+            />
+            <span class="blueprint-badge">Bathrooms</span>
+          </div>
+          <div class="card-content">
+            <h3>Marble-Top Bathroom Vanity</h3>
+            <p>Bathroom vanity with marble countertop and moisture-resistant finishes.</p>
+          </div>
+        </article>
+
+        <article
+          class="card"
+          role="button"
+          tabindex="0"
+          data-open-semimodal="true"
+          data-semimodal-trigger="true"
+          data-service="Bathrooms and Tile"
+        >
+          <div class="blueprint-frame">
+            <img src="img/primary-bath-900.avif" alt="Tempered glass shower enclosure and marble-look walls" onerror="this.src='img/shower-bench-900.avif';" />
+            <span class="blueprint-badge">Shower</span>
+          </div>
+          <div class="card-content">
+            <h3>Glass Enclosure &amp; Marble-Look Walls</h3>
+            <p>Tempered glass shower enclosure and marble-look wall tile installation.</p>
+          </div>
+        </article>
+
+        <article
+          class="card"
+          role="button"
+          tabindex="0"
+          data-open-semimodal="true"
+          data-semimodal-trigger="true"
+          data-service="Bathrooms and Tile"
+        >
+          <div class="blueprint-frame">
+            <img src="img/shower-bench-900.avif" alt="Built-in shower bench and mosaic tile floor" onerror="this.src='img/tub-shower-900.avif';" />
+            <span class="blueprint-badge">Mosaic</span>
+          </div>
+          <div class="card-content">
+            <h3>Built-In Bench &amp; Mosaic Tile</h3>
+            <p>Built-in shower bench paired with slip-resistant mosaic floor tile.</p>
+          </div>
+        </article>
+
+        <article
+          class="card"
+          role="button"
+          tabindex="0"
+          data-open-semimodal="true"
+          data-semimodal-trigger="true"
+          data-service="Concrete and Patios"
+        >
+          <div class="blueprint-frame">
+            <img src="img/concrete-walk-900.avif" alt="Front concrete walkway with diamond control joints" onerror="this.src='img/sideyard-pour-900.avif';" />
+            <span class="blueprint-badge">Concrete</span>
+          </div>
+          <div class="card-content">
+            <h3>Front Concrete Walkway</h3>
+            <p>Front concrete walkway featuring diamond-patterned control joints and crisp edges.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>MARK Soluciones Integrales — Remodeling &amp; Construction</p>
+  </footer>
+
+  <!-- Side semimodal quote drawer -->
+  <div class="semimodal-backdrop" id="semimodalBackdrop" aria-hidden="true"></div>
+  <aside class="semimodal-panel" id="semimodalDrawer" role="dialog" aria-modal="true" aria-labelledby="semimodalTitle" aria-hidden="true">
+    <div class="semimodal-header">
+      <div>
+        <span class="hero-kicker">Quick quote</span>
+        <h2 id="semimodalTitle">Request a Quote</h2>
+      </div>
+      <button type="button" class="semimodal-close" id="semimodalClose" aria-label="Close">&times;</button>
+    </div>
+    <form id="semimodalForm" class="semimodal-form">
+      <div class="field">
+        <label for="semimodalService">Service</label>
+        <select id="semimodalService" name="service">
+          <option value="General Remodeling">General Remodeling</option>
+          <option value="Bathrooms and Tile">Bathrooms and Tile</option>
+          <option value="Concrete and Patios">Concrete and Patios</option>
+          <option value="Plumbing and Electrical">Plumbing and Electrical</option>
+          <option value="Painting, Drywall and Wood">Painting, Drywall and Wood</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="semimodalName">Name</label>
+        <input id="semimodalName" name="name" type="text" required placeholder="Your name" />
+      </div>
+      <div class="field">
+        <label for="semimodalPhone">Phone</label>
+        <input id="semimodalPhone" name="phone" type="tel" required placeholder="(818) 555-0100" />
+      </div>
+      <div class="field">
+        <label for="semimodalNotes">Project details</label>
+        <textarea id="semimodalNotes" name="notes" rows="3" placeholder="Briefly describe the work needed..."></textarea>
+      </div>
+      <button type="submit" class="button">Submit Quote</button>
+      <div id="semimodalStatus" class="semimodal-status" role="status"></div>
+    </form>
+  </aside>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
